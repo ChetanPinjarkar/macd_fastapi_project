@@ -1,0 +1,1 @@
+# macd_fastapi_project
